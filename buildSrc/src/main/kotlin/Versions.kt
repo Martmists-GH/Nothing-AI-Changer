@@ -6,7 +6,13 @@ object Versions {
     // === Kotlin ===
     const val kotlin = "2.3.0"
 
+    // XPosed
+    const val xposed = "82"
+
     // === Android ===
+    const val material3 = "1.4.0"
+    const val foundation = "1.10.3"
+    const val materialIcons = "1.7.0"
     const val activityCompose = "1.12.4"
 
     // === Compose ===

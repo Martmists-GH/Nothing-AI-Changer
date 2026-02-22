@@ -21,11 +21,11 @@ repositories {
 }
 
 dependencies {
-    compileOnly("de.robv.android.xposed:api:82")
+    compileOnly("de.robv.android.xposed:api:${Versions.xposed}")
 
-    implementation("androidx.compose.material3:material3:1.4.0")
-    implementation("androidx.compose.foundation:foundation:1.10.3")
-    implementation("androidx.compose.material:material-icons-extended:1.7.0")
+    implementation("androidx.compose.material3:material3:${Versions.material3}")
+    implementation("androidx.compose.foundation:foundation:${Versions.foundation}")
+    implementation("androidx.compose.material:material-icons-extended:${Versions.materialIcons}")
     implementation("androidx.activity:activity-compose:${Versions.activityCompose}")
 }
 
