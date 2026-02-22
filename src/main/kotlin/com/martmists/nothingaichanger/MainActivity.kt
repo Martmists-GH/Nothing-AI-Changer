@@ -99,7 +99,10 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             val context = LocalContext.current
+
+            @Suppress("DEPRECATION")  // LSPosed should un-deprecate this
             val prefs = remember { context.getSharedPreferences(PREFS_NAME, MODE_WORLD_READABLE) }
+
             var showExperimental by rememberSaveable { mutableStateOf(prefs.getBoolean(EXPERIMENTAL_MODE, false)) }
             val shownEntries by remember {
                 derivedStateOf {
@@ -211,8 +214,10 @@ class MainActivity : ComponentActivity() {
                     LazyColumn(modifier = Modifier.padding(padding).fillMaxSize()) {
                         items(shownEntries.sortedBy { it.label }) { entry ->
                             val border by animateDpAsState(if (entry.asInfo() == selected) 4.dp else 0.dp)
-                            val borderColor by derivedStateOf {
-                                if (border == 0.dp) Color.Transparent else colors.primary
+                            val borderColor by remember {
+                                derivedStateOf {
+                                    if (border == 0.dp) Color.Transparent else colors.primary
+                                }
                             }
 
                             Row(
