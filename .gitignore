@@ -1,0 +1,12 @@
+### IDE
+.idea/
+*.iml
+
+### Gradle
+.gradle/
+.kotlin/
+build/
+gradle/wrapper/gradle-wrapper.jar
+
+### Android
+local.properties
