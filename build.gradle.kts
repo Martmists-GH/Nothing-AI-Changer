@@ -6,7 +6,7 @@ plugins {
     id("com.android.application")
 }
 
-extra["versionInt"] = 1
+extra["versionInt"] = 2
 extra["versionString"] = (extra["versionInt"] as Int).toString(16).padStart(6, '0').chunked(2).joinToString(".").replace(Regex("0([0-9])"), "$1")
 
 group = "com.martmists.nothingaichanger"
